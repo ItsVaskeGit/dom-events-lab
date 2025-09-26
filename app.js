@@ -29,14 +29,18 @@ operatorButtons.forEach((button) => {
 });
 
 equals.addEventListener("click", ()=> {
+    processEquals();
+});
+
+/*-------------------------------- Functions --------------------------------*/
+
+function processEquals() {
     if(number1 > 0 && number2 > 0) {
         number1 = calculateResult();
         number2 = 0;
         display.innerHTML = number1;
     }
-});
-
-/*-------------------------------- Functions --------------------------------*/
+}
 
 const calculateResult = () => {
     switch(operation) {
